@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusConnect | Resources</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Website header -->
+    <header>
+        <h1>CampusConnect</h1>
+        <p>Your Campus Life Companion</p>
+    </header>
+
+    <!-- Navigation menu -->
+    <nav class="navbar navbar-dark">
+        <div class="container justify-content-center">
+            <ul class="navbar-nav flex-row flex-wrap gap-4">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="events.html">Events</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="resources.html" aria-current="page">Resources</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+
+        <!-- Page introduction -->
+        <section class="hero">
+            <h2>Student Resources</h2>
+            <p>
+                Discover helpful academic resources, campus information,
+                and opportunities to succeed at LaGrange College.
+            </p>
+        </section>
+
+        <!-- Student resource cards -->
+        <section>
+            <h2 class="mb-4">Campus Resources</h2>
+
+            <div class="row g-4">
+
+                <div class="col-md-6">
+                    <article class="resource-card h-100">
+                        <h3>Academic Support</h3>
+                        <p>
+                            Find tutoring opportunities, academic advising,
+                            and support for your college courses.
+                        </p>
+                        <a href="https://www.lagrange.edu/"
+                           class="btn btn-primary">
+                            Visit College Website
+                        </a>
+                    </article>
+                </div>
+
+                <div class="col-md-6">
+                    <article class="resource-card h-100">
+                        <h3>Campus Library</h3>
+                        <p>
+                            Explore study spaces, research materials,
+                            books, and other academic resources.
+                        </p>
+                        <a href="https://www.lagrange.edu/"
+                           class="btn btn-primary">
+                            Visit College Website
+                        </a>
+                    </article>
+                </div>
+
+                <div class="col-md-6">
+                    <article class="resource-card h-100">
+                        <h3>Student Organizations</h3>
+                        <p>
+                            Get involved on campus, meet new people,
+                            and explore student activities.
+                        </p>
+                        <a href="events.html" class="btn btn-primary">
+                            Explore Events
+                        </a>
+                    </article>
+                </div>
+
+                <div class="col-md-6">
+                    <article class="resource-card h-100">
+                        <h3>Career Development</h3>
+                        <p>
+                            Prepare for internships, job opportunities,
+                            interviews, and your future career.
+                        </p>
+                        <a href="https://www.lagrange.edu/"
+                           class="btn btn-primary">
+                            Visit College Website
+                        </a>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Public API integration -->
+        <section id="api" class="api-section mt-5">
+
+            <h2>Explore API Data</h2>
+
+            <p>
+                Click the button below to retrieve sample posts
+                from an external public API.
+            </p>
+
+            <p class="text-muted">
+                This feature demonstrates JavaScript API integration
+                using JSONPlaceholder. The results are demonstration
+                data, not actual campus announcements.
+            </p>
+
+            <button
+                id="loadApiButton"
+                class="btn btn-primary"
+                type="button">
+                Load API Data
+            </button>
+
+            <!-- JavaScript inserts API results here -->
+            <div id="apiResults" class="mt-4" aria-live="polite">
+                Click the button to display sample API data.
+            </div>
+
+        </section>
+
+        <div class="mt-4">
+            <a href="index.html" class="btn btn-primary">
+                Back to Home
+            </a>
+        </div>
+
+    </main>
+
+    <!-- Website footer -->
+    <footer>
+        <p>CampusConnect | LaGrange College</p>
+        <p>Web Development Final Project</p>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
